@@ -1,0 +1,94 @@
+# 🌑 CINZAS
+
+> RPG de texto pós-apocalíptico para terminal, feito em Node.js.
+
+---
+
+## 📋 Sobre
+
+**Cinzas** é um RPG de texto jogado diretamente no terminal. O jogador explora um mundo destruído, navega por salas com descrições narrativas e enfrenta inimigos em combate por turnos.
+
+---
+
+## 🗂️ Estrutura do Projeto
+
+```
+cinzas/
+├── src/
+│   ├── game.js        # Loop principal de exploração
+│   ├── player.js      # Classe do jogador
+│   ├── map.js         # Dados e salas do mapa
+│   └── ui.js          # Interface com o terminal (input/output)
+├── index.js           # Entry point
+├── package.json
+└── README.md
+```
+
+---
+
+## 🚀 Como Rodar
+
+### Pré-requisitos
+
+- [Node.js](https://nodejs.org/) v18 ou superior
+
+### Instalação
+
+```bash
+# Clone ou crie a pasta do projeto
+cd cinzas
+
+# Instale as dependências
+npm install
+```
+
+### Iniciando o jogo
+
+```bash
+npm start
+# ou
+node index.js
+```
+
+---
+
+## 🎮 Como Jogar
+
+Ao iniciar, você escolhe o nome do seu personagem. A partir daí, o jogo descreve o ambiente e aguarda sua ação.
+
+### Comandos disponíveis
+
+| Comando | Descrição |
+|--------|-----------|
+| `norte` / `sul` / `leste` / `oeste` | Mover para outra sala |
+| `sair` | Encerrar o jogo |
+
+> Mais comandos serão adicionados conforme o jogo evolui (combate, inventário, etc).
+
+---
+
+## ⚔️ Mecânicas
+
+- **Exploração** — Navegue por salas com descrições únicas
+- **Combate por turnos** — Enfrente inimigos ao entrar em certas salas *(em desenvolvimento)*
+- **Sistema de status** — HP, Ataque, Defesa e Nível
+
+---
+
+## 🛣️ Roadmap
+
+- [x] Estrutura base do projeto
+- [x] Sistema de exploração de salas
+- [ ] Combate por turnos
+- [ ] Inventário e itens
+- [ ] Integração com Gemini AI para narrativa dinâmica
+- [ ] Sistema de save/load
+
+---
+
+## 🧱 Tecnologias
+
+- **Node.js** — Runtime
+- **readline** — Input no terminal (nativo)
+- **@google/generative-ai** — Integração com Gemini *(em breve)*
+- **dotenv** — Gerenciamento de variáveis de ambiente *(em breve)*
