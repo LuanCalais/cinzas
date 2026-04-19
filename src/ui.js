@@ -5,7 +5,7 @@ const rl = readline.createInterface({
   output: process.stdout,
 });
 
-function prompt(req) {
+function prompt(req, res) {
   return new Promise((resolve) => rl.question(req, res));
 }
 

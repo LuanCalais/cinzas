@@ -13,3 +13,5 @@ async function main() {
 
   const player = new Player(name.trim());
 }
+
+main();
